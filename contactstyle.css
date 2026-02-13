@@ -1,0 +1,239 @@
+/*Grundlayout */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #a0e7e5, #b4f8c8); /* Pastell-turkos bakgrund*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/*  Formulärbehållare  */
+.contact-form {
+    width: 90%;
+    max-width: 600px;
+    background: #ffffff;
+    padding: 5vw;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    color: #333;
+    border-top: 6px solid #00c7b7; /* Pastell-turkos detalj */
+}
+
+/*  Rubriker  */
+.contact-form h4 {
+    font-size: 18px;
+    text-align: center;
+    color: #009f9d;
+}
+
+/*  Textstycken  */
+.contact-form p {
+    font-size: 15px;
+}
+
+/* ----- Input-grupper ----- */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ----- Input + ikon ----- */
+.input-icon {
+    display: flex;
+    align-items: center;
+    background: #e0f7f6; /* ljus turkos */
+    padding: 13px;
+    border-radius: 10px;
+    margin-top: 6px;
+    border: 1px solid #bff5f3;
+}
+
+.input-icon i {
+    margin-right: 10px;
+    color: #009f9d;
+}
+
+.input-icon input,
+.input-icon textarea {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+}
+
+/* ----- Textarea ----- */
+textarea {
+    resize: vertical;
+}
+
+/* ----- Radio-knappar ----- */
+.warning {
+    color: red;
+    font-size: 14px;
+}
+
+/* ----- Submit-knapp ----- */
+button {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    background: #00c7b7;   /* Pastell-turkos */
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    /*Grundlayout */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #a0e7e5, #b4f8c8); /* Pastell-turkos bakgrund*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/*  Formulärbehållare  */
+.contact-form {
+    width: 90%;
+    max-width: 600px;
+    background: #ffffff;
+    padding: 5%;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    color: #333;
+    border-top: 6px solid #00c7b7; /* Pastell-turkos detalj */
+}
+
+/*  Rubriker  */
+.contact-form h4 {
+    font-size: 20px;
+    text-align: center;
+    color: #009f9d;
+}
+
+/*  Textstycken  */
+.contact-form p {
+    font-size: 16px;
+}
+
+/* ----- Input-grupper ----- */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ----- Input + ikon ----- */
+.input-icon {
+    display: flex;
+    align-items: center;
+    background: #e0f7f6; /* ljus turkos */
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 6px;
+    border: 1px solid #bff5f3;
+}
+
+.input-icon i {
+    margin-right: 8px;
+    color: #009f9d;
+}
+
+.input-icon input,
+.input-icon textarea {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+}
+
+/* ----- Textarea ----- */
+textarea {
+    resize: vertical;
+}
+
+/* ----- Radio-knappar ----- */
+.warning {
+    color: red;
+    font-size: 14px;
+}
+
+/* ----- Submit-knapp ----- */
+button {
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    background: #00c7b7;   /* Pastell-turkos */
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #009f9d;
+}
+/*responsiv för dator*/
+ @media(min-width:1025px){
+    .contact-form{
+        width: 500px;
+          }
+}
+/*responsiv för Ipad*/
+@media(min-width:601px) and (max-widt:1024){
+    .contact-form{
+        width: 300px;
+    }
+}
+/*mobil*/
+@media(max-width:600px){
+    .contact-form{
+        width: 350px;
+    }
+}
+}
+
+button:hover {
+    background: #009f9d;
+}
+/*responsiv för dator*/
+ @media(min-width:1025px){
+    .contact-form{
+        width: 500px;
+          }
+}
+/*responsiv för Ipad*/
+@media(min-width:601px) and (max-widt:1024){
+    .contact-form{
+        width: 300px;
+    }
+}
+/*mobil*/
+@media(max-width:600px){
+    .contact-form{
+        width: 350px;
+    }
+}

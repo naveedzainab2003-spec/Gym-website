@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="CSS/contactstyle.css">  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.css">
+</head>
+
+<body>
+    <div class="contact-form">
+
+        <h4>Kontakta oss</h4>
+        <p>Du kan nå oss via e-post:
+            <a href="mailto:naveedzainab2003@gmail.com">Skicka meddelande</a><br>
+            eller telefon: +46 733 300 000
+        </p>
+
+        <p>
+            Lämna ett meddelande så återkommer vi så fort som möjligt.
+        </p>
+
+        <form>
+            <div class="input-group">
+                <label for="name">Namn</label>
+                <div class="input-icon">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="name" placeholder="Skriv ditt namn" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="email">E-post</label>
+                <div class="input-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Skriv din e-post" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Meddelande</label>
+                <div class="input-icon">
+                    <i class="fa-solid fa-comment"></i>
+                    <textarea id="message" placeholder="Skriv ditt meddelande" rows="4"></textarea>
+                </div>
+            </div>
+
+            <p><b>Hur gammal är du?</b></p>
+
+            <label>
+                <input type="radio" name="alder" value="16plus"> Över 16 år
+            </label><br>
+            <label>
+                <input type="radio" name="alder" value="16minus"> Under 16 år
+            </label>
+
+            <p class="warning">Personer under 16 år får inte träna.</p>
+
+            <button type="submit">Skicka</button>
+        </form>
+    </div>
+</body>
+
+</html>
